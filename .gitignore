@@ -1,0 +1,20 @@
+# ROS build folders
+build/
+devel/
+log/
+
+# VSCode or JetBrains settings
+.vscode/
+.idea/
+
+# Catkin/Colcon install
+install/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac/Windows junk
+.DS_Store
+Thumbs.db
+

@@ -1,20 +1,42 @@
-# ROS build folders
-build/
-devel/
-log/
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
 
-# VSCode or JetBrains settings
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
 .vscode/
 .idea/
 
-# Catkin/Colcon install
-install/
-
-# Python cache
-__pycache__/
-*.pyc
-
-# Mac/Windows junk
+# Logs & junk
+logs/
+*.log
 .DS_Store
 Thumbs.db
+
+# Build / caches
+build/
+dist/
+*.cache/
+
+# Data / outputs (adjust to your project)
+data/
+outputs/
+checkpoints/
+
+# ML artifacts (use Git LFS for these if you keep them)
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+*.npz
 
